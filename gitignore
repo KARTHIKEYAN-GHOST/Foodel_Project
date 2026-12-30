@@ -1,0 +1,93 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.iml
+.flutter-*
+.metadata
+
+# Android / Gradle generated files
+**/.gradle/
+**/local.properties
+**/captures/
+**/.cxx/
+**/GeneratedPluginRegistrant.java
+**/key.properties
+**/*.keystore
+**/*.jks
+# Keep gradlew, gradlew.bat and gradle-wrapper.jar tracked.
+
+# iOS generated files
+**/Pods/
+**/.symlinks/
+**/Flutter/ ephemeral/
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+**/Runner/GeneratedPluginRegistrant.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python environments and packaging
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+build/
+dist/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node / frontend tooling
+node_modules/
+jspm_packages/
+.npm/
+.yarn/cache/
+
+# Frappe / Bench local site data and generated assets
+sites/
+!sites/apps.txt
+!sites/apps.json
+!sites/common_site_config.json.example
+assets/
+logs/
+config/
+*.log
+*.pid
+*.sock
+
+# Editors / operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Secrets and local credentials
+*.pem
+*.key
+secrets.json
+credentials.json

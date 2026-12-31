@@ -199,10 +199,9 @@ The command will ask for the MariaDB root password and a site Administrator pass
 From the Bench directory, get the backend app from this repository:
 
 ```bash
-bench get-app <YOUR_REPOSITORY_URL> --branch <YOUR_BRANCH_NAME>
+bench get-app https://github.com/KARTHIKEYAN-GHOST/Foodel_Project
 ```
 
-Replace the placeholders with the GitHub URL and branch containing the `food_delivery` Frappe app.
 
 If you have already cloned this repository locally, you can use the local app path instead:
 
